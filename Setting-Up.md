@@ -1,5 +1,3 @@
-# Setting Up
-
 nuTagger is a OS-independent program, meaning it can run on Microsoft Windows, Mac OS X and various GNU/Linux distributions. But before being able to run nuTagger, you must first install the _Java Runtime Environment (JRE)_ for it to work.
 
 ## Installing the JRE
